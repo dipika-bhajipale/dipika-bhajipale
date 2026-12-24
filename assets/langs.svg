@@ -59,9 +59,9 @@
       <rect x="20" y="42" width="593" height="22" fill="#3178c6"/>
       <rect x="613" y="42" width="89" height="22" fill="#f1e05a"/>
       <rect x="702" y="42" width="39" height="22" fill="#e34c26"/>
-      <rect x="741" y="42" width="21" height="22" fill="#a91e50"/>
-      <rect x="762" y="42" width="16" height="22" fill="#663399"/>
-      <rect x="778" y="42" width="1" height="22" fill="#C1F12E"/>
+      <rect x="741" y="42" width="22" height="22" fill="#a91e50"/>
+      <rect x="763" y="42" width="16" height="22" fill="#663399"/>
+      <rect x="779" y="42" width="1" height="22" fill="#C1F12E"/>
   </g>
 
   <!-- Shimmer overlay on bar: diagonal rect translates across, clipped to bar -->
@@ -73,9 +73,9 @@
 
   <!-- Legend with pulse -->
   <circle class="pulse" cx="25" cy="88" r="5" fill="#3178c6" style="animation-delay:0.0s;"/>
-  <text x="36" y="92.5" class="leg">TypeScript 78.1%</text>
+  <text x="36" y="92.5" class="leg">TypeScript 78.0%</text>
   <circle class="pulse" cx="151" cy="88" r="5" fill="#f1e05a" style="animation-delay:0.4s;"/>
-  <text x="162" y="92.5" class="leg">JavaScript 11.7%</text>
+  <text x="162" y="92.5" class="leg">JavaScript 11.8%</text>
   <circle class="pulse" cx="277" cy="88" r="5" fill="#e34c26" style="animation-delay:0.8s;"/>
   <text x="288" y="92.5" class="leg">HTML 5.2%</text>
   <circle class="pulse" cx="403" cy="88" r="5" fill="#a91e50" style="animation-delay:1.2s;"/>
